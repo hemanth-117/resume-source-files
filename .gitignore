@@ -1,0 +1,17 @@
+# Generated PDFs (never committed to git)
+*.pdf
+
+# LaTeX intermediate / auxiliary build files
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.nav
+*.snm
+*.vrb
+*.bbl
+*.blg
+*.dvi

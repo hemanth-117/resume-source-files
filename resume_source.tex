@@ -67,8 +67,6 @@
 
 %==================== HEADER ====================
 
-%==================== HEADER ====================
-
 \begin{center}
     {\LARGE\textbf{Pagoti Hemanth Naidu}}\\[6pt]
 
@@ -107,9 +105,9 @@ B.Tech in Computer Science and Engineering
 \resumeSubheading{Software Development $|$ Full-Time $|$ Go}
 
 \begin{itemize}
-    \item Working on a \textbf{real-time L2 metric computation pipeline} to derive multiple user-level metrics from device-generated L1 data.
+    \item Built an end-to-end \textbf{L2 metric computation pipeline} using Kafka, Redis, and Go worker pools with goroutines to process device-generated L1 data and store computed user-level metrics in ClickHouse.
 
-    \item Added \textbf{recomputation support} for user data, including admin-triggered workflows to regenerate data using available user history.
+    \item Implemented \textbf{recomputation workflows} to regenerate user data from available historical records, including admin-triggered execution.
 
     \item Developed latency-optimized backend APIs and asynchronous worker flows, leveraging \textbf{caching, database optimizations, distributed tracing, debugging events, and alerting} to improve performance and service observability.
 \end{itemize}
@@ -192,26 +190,17 @@ B.Tech in Computer Science and Engineering
 \resumeSection{Technical Skills}
 
 \begin{tabularx}{\linewidth}{@{}>{\bfseries}p{3.4cm} X@{}}
-    Programming: & Python, C++, Java, Assembly, Go \\
+    Programming Languages: & Go, C++, Python, Java, Assembly \\
 
-    Web Development: & React, React Native, JavaScript \\
+    Backend \& Messaging: & Kafka, Redis, Elasticsearch \\
 
-    Software: & Git, \LaTeX, GDB, Sphinx, Doxygen, Jupyter, Docker, Wireshark, GitLab, Jira, Snyk \\
+    Databases: & ClickHouse, PostgreSQL, DynamoDB \\
 
-    Packages: & NumPy, Matplotlib, FLTK, Pandas, Torchvision, PyTorch
+    Frameworks: & React, JavaScript \\
+
+    Tools \& Infrastructure: & Docker, Git, GDB, Wireshark, GitLab, Jira, Snyk, GCP \\
+
+    Libraries: & NumPy, Matplotlib, Pandas, PyTorch, Torchvision
 \end{tabularx}
-
-%==================== ADD NEW SECTIONS BELOW ====================
-
-% Example:
-%
-% \resumeSection{Publications}
-% Add publication details here.
-%
-% \resumeSection{Open Source}
-% Add open-source contributions here.
-%
-% \resumeSection{Certifications}
-% Add certifications here.
 
 \end{document}
